@@ -1,11 +1,11 @@
 # موسوعة النماذج الضريبية
 
-50 نموذجاً من نماذج قانون الإجراءات الضريبية الموحد، تُملأ على الموبايل وتخرج PDF أو Word أو للطباعة. كل ما تكتبه يُحفظ على جهازك فقط.
+55 نموذجاً من نماذج قانون الإجراءات الضريبية الموحد، تُملأ على الموبايل وتخرج PDF أو Word أو للطباعة. كل ما تكتبه يُحفظ على جهازك فقط.
 
 ## التنزيل
 
-نسخة أندرويد 1.5 (أندرويد 7 أو أحدث):
-[تنزيل التطبيق](https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.5.apk)
+نسخة أندرويد 1.6 (أندرويد 7 أو أحدث):
+[تنزيل التطبيق](https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.6.apk)
 
 التحديثات التالية تصل من داخل التطبيق: «المزيد»، ثم «عن التطبيق والتحديثات».
 
