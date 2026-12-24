@@ -1,9 +1,10 @@
 {
-  "version": "1.4",
-  "build": 5,
-  "url": "https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.4.apk",
+  "version": "1.5",
+  "build": 6,
+  "url": "https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.5.apk",
   "notes": [
-    "مجموعة سادسة «الدفعات المقدمة»: سبعة نماذج جديدة من (1) إلى (7)، فأصبحت الموسوعة 50 نموذجاً",
-    "طلب تطبيق النظام، والموافقة عليه، وتعديله، والعدول عنه، ورفض العدول، والإعفاء منه، وإلغاؤه"
+    "مثال مملوء ببيانات وهمية لكل نموذج من نماذج الدفعات المقدمة السبعة، تجده في «المحفوظات» وأول اسمه «مثال»",
+    "المثال يُفتح ويُعدَّل ويُطبع ويُحذف كأي نموذج محفوظ، ومحفوظاتك كما هي",
+    "مجموعة «السداد والتحصيل الجبري» صار اسمها «التحصيل والحجز»"
   ]
 }
