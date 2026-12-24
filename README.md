@@ -4,8 +4,8 @@
 
 ## التنزيل
 
-نسخة أندرويد 1.2 (أندرويد 7 أو أحدث):
-[تنزيل التطبيق](https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.2.apk)
+نسخة أندرويد 1.3 (أندرويد 7 أو أحدث):
+[تنزيل التطبيق](https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.3.apk)
 
 التحديثات التالية تصل من داخل التطبيق: «المزيد»، ثم «عن التطبيق والتحديثات».
 
