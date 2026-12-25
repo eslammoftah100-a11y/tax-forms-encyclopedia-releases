@@ -1,11 +1,11 @@
 # موسوعة النماذج الضريبية
 
-92 نموذجاً ضريبياً، تُملأ على الموبايل وتخرج PDF أو Word أو للطباعة. كل ما تكتبه يُحفظ على جهازك فقط.
+95 نموذجاً ضريبياً، تُملأ على الموبايل وتخرج PDF أو Word أو للطباعة. كل ما تكتبه يُحفظ على جهازك فقط.
 
 ## التنزيل
 
-نسخة أندرويد 1.7 (أندرويد 7 أو أحدث):
-[تنزيل التطبيق](https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.7.apk)
+نسخة أندرويد 1.8 (أندرويد 7 أو أحدث):
+[تنزيل التطبيق](https://raw.githubusercontent.com/eslammoftah100-a11y/tax-forms-encyclopedia-releases/main/tax-forms-encyclopedia-1.8.apk)
 
 التحديثات التالية تصل من داخل التطبيق: «المزيد»، ثم «عن التطبيق والتحديثات».
 
